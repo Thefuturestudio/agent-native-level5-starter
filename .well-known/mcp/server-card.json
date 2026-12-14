@@ -8,11 +8,11 @@
     "version": "1.0.0"
   },
   "description": "Zero-config stateless Streamable HTTP MCP server exposing read-only site search and canonical site context.",
-  "url": "/mcp",
-  "endpoint": "/mcp",
+  "url": "https://agent-native-level5-starter.vercel.app/mcp",
+  "endpoint": "https://agent-native-level5-starter.vercel.app/mcp",
   "transport": {
     "type": "streamable-http",
-    "endpoint": "/mcp"
+    "endpoint": "https://agent-native-level5-starter.vercel.app/mcp"
   },
   "authentication": {
     "required": false

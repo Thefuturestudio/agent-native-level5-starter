@@ -3,10 +3,10 @@
   "description": "Read-only public A2A agent exposing site search and canonical site metadata.",
   "version": "1.0.0",
   "protocolVersion": "0.3.0",
-  "url": "/a2a",
+  "url": "https://agent-native-level5-starter.vercel.app/a2a",
   "supportedInterfaces": [
     {
-      "url": "/a2a",
+      "url": "https://agent-native-level5-starter.vercel.app/a2a",
       "protocolBinding": "JSONRPC",
       "protocolVersion": "1.0"
     }
