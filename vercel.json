@@ -10,7 +10,7 @@
       ],
       "destination": "/api/agent-search?markdown=1"
     },
-    { "source": "/", "destination": "/home.html" },
+    { "source": "/", "destination": "/home" },
     { "source": "/.well-known/search", "destination": "/api/agent-search" },
     { "source": "/.well-known/search/", "destination": "/api/agent-search" },
     { "source": "/mcp", "destination": "/api/mcp" },
