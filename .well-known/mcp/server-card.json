@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "agent-native-level5-starter",
+    "title": "Agent-Native Level 5 Starter MCP Server",
+    "version": "1.0.0"
+  },
+  "description": "Zero-config stateless Streamable HTTP MCP server exposing read-only site search and canonical site context.",
+  "url": "/mcp",
+  "endpoint": "/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "/mcp"
+  },
+  "authentication": {
+    "required": false
+  },
+  "capabilities": {
+    "tools": { "listChanged": false },
+    "resources": false,
+    "prompts": false
+  },
+  "tools": [
+    {
+      "name": "search_site",
+      "description": "Search indexed public pages and return ranked Markdown snippets."
+    },
+    {
+      "name": "get_site_context",
+      "description": "Return canonical public site metadata and endpoint directory."
+    }
+  ]
+}

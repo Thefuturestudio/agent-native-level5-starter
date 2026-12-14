@@ -1,0 +1,29 @@
+{
+  "name": "agent-native-level5-starter",
+  "version": "1.0.0",
+  "description": "Zero-config Vercel starter template implementing a Level-5 Agent-Native website: Streamable HTTP MCP, A2A agent card, Markdown content negotiation, llms.txt, Agent Skills SHA-256 index, and DNS-AID blueprint.",
+  "scripts": {
+    "test": "node --test tests/starter.test.js"
+  },
+  "keywords": [
+    "vercel-template",
+    "mcp",
+    "a2a",
+    "agent-native",
+    "level-5",
+    "llms-txt",
+    "markdown-negotiation",
+    "ai-agents",
+    "aeo"
+  ],
+  "author": "The Future Studio Agency, LLC <info@thefuturestudio.online>",
+  "license": "MIT",
+  "homepage": "https://thefuturestudio.online/developers/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Thefuturestudio/agent-native-level5-starter.git"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

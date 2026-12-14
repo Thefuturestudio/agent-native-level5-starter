@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agent-Native Level 5 Starter — MCP, A2A &amp; Markdown Negotiation</title>
+  <meta name="description" content="Zero-config Vercel starter template implementing Level-5 Agent-Native web standards: Streamable HTTP MCP, A2A JSON-RPC, Accept: text/markdown negotiation, llms.txt, and Agent Skills." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">Level-5 Agent-Native Website Starter &middot; MIT</p>
+      <h1>One URL for Humans.<br />Clean Protocols for AI Agents.</h1>
+      <p class="lede">
+        Zero dependencies. Zero environment variables. Deploy to Vercel and immediately expose
+        <code>/mcp</code>, <code>/a2a</code>, <code>/.well-known/search</code>, <code>/llms.txt</code>,
+        <code>Accept: text/markdown</code> negotiation, and SHA-256 verified Agent Skills.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#playground">Test Live Endpoints</a>
+        <a class="btn btn-secondary" href="/llms.txt">Inspect /llms.txt</a>
+        <a class="btn btn-secondary" href="https://thefuturestudio.online/developers/" target="_blank" rel="noopener">Level-5 Reference</a>
+      </div>
+    </header>
+
+    <section id="playground" class="card">
+      <div class="card-head">
+        <h2>Interactive Protocol Playground</h2>
+        <p>Click any check below to hit this deployment's live endpoints right from your browser.</p>
+      </div>
+      <div class="controls" role="group" aria-label="Live endpoint checks">
+        <button type="button" data-check="mcp">POST /mcp (initialize)</button>
+        <button type="button" data-check="mcp-tools">POST /mcp (tools/list)</button>
+        <button type="button" data-check="a2a">POST /a2a (message/send)</button>
+        <button type="button" data-check="search">GET /.well-known/search</button>
+        <button type="button" data-check="markdown">GET / (Accept: text/markdown)</button>
+        <button type="button" data-check="context">GET /api/v1/site-context</button>
+      </div>
+      <pre id="output" aria-live="polite">Click a button above to inspect live response headers and payload...</pre>
+    </section>
+
+    <section id="endpoints" class="grid">
+      <article class="card">
+        <h3>Discovery Layer (Levels 1–3)</h3>
+        <ul>
+          <li><a href="/robots.txt">/robots.txt</a> — <code>Content-Signal</code> policy</li>
+          <li><a href="/llms.txt">/llms.txt</a> — concise Markdown index</li>
+          <li><a href="/.well-known/api-catalog">/.well-known/api-catalog</a> — RFC 9727 linkset</li>
+          <li><a href="/.well-known/agent-skills/index.json">/.well-known/agent-skills/index.json</a> — SHA-256 skill digests</li>
+          <li><a href="/openapi.json">/openapi.json</a> — OpenAPI 3.1 contract</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Agent Protocol Layer (Levels 4–5)</h3>
+        <ul>
+          <li><a href="/.well-known/mcp/server-card.json">/.well-known/mcp/server-card.json</a> — MCP v1 card</li>
+          <li><a href="/mcp">/mcp</a> — Streamable HTTP MCP <code>2025-06-18</code></li>
+          <li><a href="/.well-known/agent-card.json">/.well-known/agent-card.json</a> — A2A Agent Card</li>
+          <li><a href="/a2a">/a2a</a> — Read-only A2A JSON-RPC</li>
+          <li><strong>DNS-AID (Level 5):</strong> Add DNSSEC + <code>_mcp._agents</code> HTTPS record on your custom domain.</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <p>
+        MIT open-source template maintained by
+        <a href="https://thefuturestudio.online/developers/" target="_blank" rel="noopener">The Future Studio</a>.
+        Customize <code>config/site.json</code> and deploy in under 2 minutes.
+      </p>
+    </footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

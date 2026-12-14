@@ -1,0 +1,29 @@
+{
+  "name": "Agent-Native Level 5 Starter",
+  "tagline": "Zero-config static + serverless starter built for both humans and AI agents.",
+  "description": "Reference Level-5 Agent-Native website template exposing /mcp (Streamable HTTP), /a2a (JSON-RPC), /.well-known/search, /api/v1/site-context, /llms.txt, and Accept: text/markdown negotiation.",
+  "organization": "Your Organization Name",
+  "documentationUrl": "https://thefuturestudio.online/developers/",
+  "contactEmail": "hello@example.com",
+  "languages": ["en"],
+  "pages": [
+    {
+      "path": "/",
+      "title": "Agent-Native Level 5 Starter — Overview",
+      "description": "Deploy a Level-5 agent-ready website on Vercel with MCP, A2A, Markdown negotiation, and verifiable Agent Skills in one click.",
+      "snippet": "This starter serves semantic HTML to browsers and clean Markdown to AI agents sending Accept: text/markdown, while exposing stateless /mcp and /a2a endpoints."
+    },
+    {
+      "path": "/#endpoints",
+      "title": "Discovery & Protocol Endpoints",
+      "description": "Live endpoints: /mcp, /a2a, /.well-known/search, /api/v1/site-context, /llms.txt, /.well-known/api-catalog, and /.well-known/agent-skills/index.json.",
+      "snippet": "All agent endpoints are read-only, require zero authentication or environment variables, and emit RFC RateLimit and Link discovery headers."
+    },
+    {
+      "path": "/#dns-aid",
+      "title": "Level 5 DNSSEC & DNS-AID Guide",
+      "description": "How to add DNSSEC and _mcp._agents / _a2a._agents / _index._agents HTTPS records to reach Level 5 cryptographic discovery.",
+      "snippet": "Enable DNSSEC at your DNS provider, verify AD=True via Google DoH, and publish HTTPS records for _mcp._agents, _a2a._agents, and _index._agents."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Agent-Native Level 5 Starter API",
+    "version": "1.0.0",
+    "description": "Read-only public discovery, search, and site-context endpoints for AI agents."
+  },
+  "paths": {
+    "/api/v1/site-context": {
+      "get": {
+        "summary": "Get canonical structured site context",
+        "responses": {
+          "200": {
+            "description": "Canonical public site metadata"
+          }
+        }
+      }
+    },
+    "/.well-known/search": {
+      "get": {
+        "summary": "Search indexed public pages and return Markdown or JSON",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ranked search results"
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "summary": "Streamable HTTP MCP JSON-RPC 2.0 endpoint",
+        "responses": {
+          "200": { "description": "JSON-RPC response" }
+        }
+      }
+    },
+    "/a2a": {
+      "post": {
+        "summary": "Read-only A2A JSON-RPC endpoint",
+        "responses": {
+          "200": { "description": "A2A task response" }
+        }
+      }
+    }
+  }
+}

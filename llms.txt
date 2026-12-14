@@ -1,0 +1,18 @@
+# Agent-Native Level 5 Starter
+
+> Zero-config Vercel template implementing a Level-5 Agent-Native website with Streamable HTTP MCP, A2A JSON-RPC, Markdown content negotiation, verifiable Agent Skills, and RFC 9727 API Catalog discovery.
+
+## Machine-Readable Endpoints
+
+- [Streamable HTTP MCP](/mcp): Read-only MCP `2025-06-18` JSON-RPC endpoint (`search_site`, `get_site_context`).
+- [MCP Server Card](/.well-known/mcp/server-card.json): MCP discovery metadata.
+- [A2A Endpoint](/a2a): Read-only A2A `0.3.0` JSON-RPC agent endpoint.
+- [A2A Agent Card](/.well-known/agent-card.json): Public A2A agent capability card.
+- [Agent Search](/.well-known/search?q=endpoints): Keyword search returning ranked Markdown snippets.
+- [Site Context API](/api/v1/site-context): Canonical structured JSON facts.
+- [API Catalog](/.well-known/api-catalog): RFC 9727 linkset pointing to `/openapi.json`.
+- [Agent Skills Index](/.well-known/agent-skills/index.json): Verifiable SHA-256 skill index.
+
+## Reference Architecture
+
+Originally designed and open-sourced under MIT by [The Future Studio](https://thefuturestudio.online/developers/).

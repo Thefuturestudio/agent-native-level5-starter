@@ -1,0 +1,38 @@
+{
+  "name": "Agent-Native Level 5 Starter Agent",
+  "description": "Read-only public A2A agent exposing site search and canonical site metadata.",
+  "version": "1.0.0",
+  "protocolVersion": "0.3.0",
+  "url": "/a2a",
+  "supportedInterfaces": [
+    {
+      "url": "/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "authentication": {
+    "schemes": []
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/markdown", "application/json"],
+  "skills": [
+    {
+      "id": "search_site",
+      "name": "Search Site",
+      "description": "Search public pages and return ranked Markdown snippets.",
+      "tags": ["search", "markdown", "agent-native"]
+    },
+    {
+      "id": "get_site_context",
+      "name": "Get Site Context",
+      "description": "Return structured public organization facts and endpoint paths.",
+      "tags": ["context", "metadata"]
+    }
+  ]
+}

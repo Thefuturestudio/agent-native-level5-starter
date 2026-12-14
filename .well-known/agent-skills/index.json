@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "search-site",
+      "type": "skill-md",
+      "description": "Search indexed public pages via /.well-known/search or POST /mcp.",
+      "url": "/.well-known/agent-skills/search-site/SKILL.md",
+      "digest": "sha256:b6a124bb0cc6936cf8a2cb39722312fa33bfb69bc88df2a5847c45b6e19f82e2"
+    }
+  ]
+}
